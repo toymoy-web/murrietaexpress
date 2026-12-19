@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://expressplumbermurrieta.com/about/</loc><lastmod>2026-09-08</lastmod></url>
   <url><loc>https://expressplumbermurrieta.com/backflow-testing-prevention/</loc><lastmod>2026-09-08</lastmod></url>
-  <url><loc>https://expressplumbermurrieta.com/bear-creek-murrieta-ca/</loc><lastmod>2026-11-05</lastmod></url>
+  <url><loc>https://expressplumbermurrieta.com/bear-creek-murrieta-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbermurrieta.com/assets/images/editorial/acoustic-78af97d4ad.webp</image:loc></image:image></url>
   <url><loc>https://expressplumbermurrieta.com/blog/canyon-lake-history-gate-access/</loc><lastmod>2026-09-08</lastmod></url>
-  <url><loc>https://expressplumbermurrieta.com/blog/first-5-minutes-after-pipe-bursts/</loc><lastmod>2026-09-08</lastmod></url>
+  <url><loc>https://expressplumbermurrieta.com/blog/first-5-minutes-after-pipe-bursts/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbermurrieta.com/assets/images/editorial/shutoff2-1e9430c786.webp</image:loc></image:image></url>
   <url><loc>https://expressplumbermurrieta.com/blog/gas-smell-what-to-do/</loc><lastmod>2026-09-08</lastmod></url>
   <url><loc>https://expressplumbermurrieta.com/blog/how-hard-is-murrieta-water/</loc><lastmod>2026-09-08</lastmod></url>
   <url><loc>https://expressplumbermurrieta.com/blog/</loc><lastmod>2026-09-08</lastmod></url>
@@ -25,7 +25,7 @@
   <url><loc>https://expressplumbermurrieta.com/commercial-plumbing/</loc><lastmod>2026-09-08</lastmod></url>
   <url><loc>https://expressplumbermurrieta.com/contact/</loc><lastmod>2026-09-08</lastmod></url>
   <url><loc>https://expressplumbermurrieta.com/copper-canyon-murrieta-ca/</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://expressplumbermurrieta.com/drain-cleaning/</loc><lastmod>2026-09-08</lastmod></url>
+  <url><loc>https://expressplumbermurrieta.com/drain-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbermurrieta.com/assets/images/editorial/drain-detail-1d5beefbb1.webp</image:loc></image:image><image:image><image:loc>https://expressplumbermurrieta.com/assets/images/editorial/camera-7b30c4cc9e.webp</image:loc></image:image></url>
   <url><loc>https://expressplumbermurrieta.com/faucet-sink-repair/</loc><lastmod>2026-09-08</lastmod></url>
   <url><loc>https://expressplumbermurrieta.com/french-valley-ca/</loc><lastmod>2026-10-02</lastmod></url>
   <url><loc>https://expressplumbermurrieta.com/garbage-disposal-repair/</loc><lastmod>2026-09-08</lastmod></url>
